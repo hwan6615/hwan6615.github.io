@@ -13,6 +13,7 @@ order: 4
 	* Lab : [https://sites.google.com/view/dice-lab](https://sites.google.com/view/dice-lab)
 	* Blog : [https://hwan6615.github.io/](https://hwan6615.github.io/)
 	* GitHub : [https://github.com/hwan6615](https://github.com/hwan6615)
+	* LinkedIn : [https://www.linkedin.com/in/kdh0312/](https://www.linkedin.com/in/kdh0312/)
 
 # Education
 * 2016.02 ~ 2022.02
@@ -56,7 +57,7 @@ order: 4
 * Rethinking Text-Only Image Captioning: A Text-Level Noise Approach to Contextual Understanding
 	* 한국기술교육대학교 석사 학위논문, 2025.08.28
 	* [link](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=8d85ff1c45eceb6affe0bdc3ef48d419&keyword=Rethinking%20Text-Only%20Image%20Captioning:%20A%20Text-Level%20Noise%20Approach%20to%20Contextual%20Understanding)
-	* (진행중) ICIP 2026 컨퍼런스 논문 제출
+	* WACV 2027 (Algorithms Track) 투고, 심사 진행 중
 
 # Awards
 * [국립국어원 인공지능 언어능력 평가 2위](https://kli.korean.go.kr/corpus/task/taskList.do?taskId=1&clCd=END_TASK&subMenuId=sub01), 국립국어원장상 수상, 2021
@@ -66,12 +67,19 @@ order: 4
 
 # Experiences
 * Work Experiences
-	* (2026~) Typography Image Generation 모델 개발을 위한 Ray 기반 대규모 데이터 수집 및 처리, Eval Ops
-		* (2026.03.03 – 진행중), 네이버클라우드 Foundation Model ML Engineer 체험형 인턴
-		* Typography T2I 학습 데이터 파이프라인 구축, VLM/OCR 기반 품질 필터링, 텍스트 렌더링 벤치마크 및 Eval Ops, WebDataset/Object Storage delivery 자동화
+	* (2026) Typography 특화 이미지 생성 모델 개발을 위한 데이터셋 구축, 벤치마크, 평가 파이프라인 설계
+		* (2026.03.03 – 2026.08.28), 네이버클라우드 Foundation Model ML Engineer 체험형 인턴
+		* Pretraining/finetuning 데이터셋 구축부터 벤치마크 선정/구축 및 평가까지 학습을 제외한 전 과정 주도
+		* 공식 Korean PP-OCRv5 recognizer finetuning (validation exact 32.98% → 69.15%, natural holdout exact 46.51% → 76.74%)
+		* Qwen3-VL 기반 reward를 Flow-GRPO 강화학습 진단 훈련에 연결해 검증, 반복 출력으로 인한 reward 왜곡 실패 사례 진단 및 재현 가능한 평가 정책 설계
+		* vLLM 기반 추론 최적화 (지연시간 약 44% 개선, 처리량 약 16% 개선)
+		* 사내 H100 GPU 서버(Kubernetes 클러스터) 환경에서 k9s로 워크로드 관리하며 벤치마크 평가 수행
 
 	* (2025) MLLM을 활용한 소셜 미디어 이미지 참여도 스코어링 모델 개발
 		* (2025.09.01 – 2025.10.24), 네이버 AI Machine Learning Engineer 체험형 인턴
+		* Aesthetic quality/user preference를 분리한 structured prompt 설계, 중복 제거/stratified sampling 기반 평가셋 구성
+		* 정답 데이터 부재 환경에서 pairwise LLM-as-Judge 평가 프레임워크 직접 설계
+		* Python 기반 multithreading/mini-batch 배치 스코어링 클라이언트 구현
 
 * Projects
 	* (2026.02) AI Tech Blog Team: 장기 기억(Memory)을 탑재한 자가 발전형 Multi-Agent 시스템 [v2.0 고도화](https://github.com/hwan6615/Multi-Agent-Tech-Blog-Automation)
@@ -122,7 +130,7 @@ order: 4
 * Databases & Retrieval: FAISS, Rank_BM25, MinIO
 * Research Areas: LLM/MLLM, RAG (Retrieval-Augmented Generation), Hybrid Retrieval, Agentic Workflow, Multi-Agent Systems, Long-term Memory, Function Calling, NLP, Prompt Engineering, LLM Ops
 * ML/CV Data & Eval Ops: VLM/OCR Pipeline, Typography T2I Data Curation, WebDataset, vLLM Serving, Object Storage, Benchmark Automation
-* Tools: Linux, Docker, Docker Compose, Git, uv
-* Server: A6000, Titan
+* Tools: Linux, Docker, Docker Compose, Kubernetes (k9s), Git, uv
+* Server: A6000, Titan, H100
 <!-- > Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
 {: .prompt-tip } -->
