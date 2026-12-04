@@ -58,7 +58,6 @@ order: 4
 * Rethinking Text-Only Image Captioning: A Text-Level Noise Approach to Contextual Understanding
 	* 한국기술교육대학교 석사 학위논문, 2025.08.28
 	* [link](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=8d85ff1c45eceb6affe0bdc3ef48d419&keyword=Rethinking%20Text-Only%20Image%20Captioning:%20A%20Text-Level%20Noise%20Approach%20to%20Contextual%20Understanding)
-	* WACV 2027 (Algorithms Track) 투고, 2026.10 불합격
 
 # Awards
 * [국립국어원 인공지능 언어능력 평가 2위](https://kli.korean.go.kr/corpus/task/taskList.do?taskId=1&clCd=END_TASK&subMenuId=sub01), 국립국어원장상 수상, 2021
