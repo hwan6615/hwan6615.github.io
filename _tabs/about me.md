@@ -38,6 +38,7 @@ order: 4
 	* Named Entity Recognition
 	* Text Summarization
 	* Information Retrieval
+		* Knowledge Graph & Ontology
 	* Text Generation
 	* Intent Classification
 	* Intent Induction
@@ -57,7 +58,7 @@ order: 4
 * Rethinking Text-Only Image Captioning: A Text-Level Noise Approach to Contextual Understanding
 	* 한국기술교육대학교 석사 학위논문, 2025.08.28
 	* [link](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=8d85ff1c45eceb6affe0bdc3ef48d419&keyword=Rethinking%20Text-Only%20Image%20Captioning:%20A%20Text-Level%20Noise%20Approach%20to%20Contextual%20Understanding)
-	* WACV 2027 (Algorithms Track) 투고, 심사 진행 중
+	* WACV 2027 (Algorithms Track) 투고, 2026.10 불합격
 
 # Awards
 * [국립국어원 인공지능 언어능력 평가 2위](https://kli.korean.go.kr/corpus/task/taskList.do?taskId=1&clCd=END_TASK&subMenuId=sub01), 국립국어원장상 수상, 2021
@@ -72,7 +73,7 @@ order: 4
 		* Pretraining/finetuning 데이터셋 구축부터 벤치마크 선정/구축 및 평가까지 학습을 제외한 전 과정 주도
 		* 공식 Korean PP-OCRv5 recognizer finetuning (validation exact 32.98% → 69.15%, natural holdout exact 46.51% → 76.74%)
 		* Qwen3-VL 기반 reward를 Flow-GRPO 강화학습 진단 훈련에 연결해 검증, 반복 출력으로 인한 reward 왜곡 실패 사례 진단 및 재현 가능한 평가 정책 설계
-		* vLLM 기반 추론 최적화 (지연시간 약 44% 개선, 처리량 약 16% 개선)
+		* vLLM 기반 추론 최적화 (온보딩 워크숍, V100 8장: 이미지 1만 건대 캡셔닝 파이프라인 처리량 13.63 → 29.24 samples/sec, vLLM 적용/배치 설정/출력 길이 제한/단계 분리를 함께 적용한 결과)
 		* 사내 H100 GPU 서버(Kubernetes 클러스터) 환경에서 k9s로 워크로드 관리하며 벤치마크 평가 수행
 
 	* (2025) MLLM을 활용한 소셜 미디어 이미지 참여도 스코어링 모델 개발
@@ -82,6 +83,9 @@ order: 4
 		* Python 기반 multithreading/mini-batch 배치 스코어링 클라이언트 구현
 
 * Projects
+	* (2026.11 – 2026.12) LLM Wiki와 지식 그래프(RDF/SPARQL)를 함께 쓰는 논문 검색 시스템 개발과 위키만/일반 RAG와의 비교 평가, 개인 프로젝트 [GitHub](https://github.com/hwan6615/ontology-llm-wiki), [블로그](https://hwan6615.github.io/posts/llm-wiki-knowledge-graph/)
+		* video retrieval 논문 33편에서 모델이 추출한 사실을 코드가 원문 표와 대조해 RDF 그래프와 위키를 자동 구축, SPARQL 조회 결과에 근거(논문/표 번호)를 붙여 답변 (로컬 Ollama qwen3.5:9b)
+		* 조건을 가린 LLM 판정자(원문 인용을 코드가 검증)로 평가: 정밀도 0.98 (위키만 0.81, 일반 RAG 0.76), 위키만과의 재현율 차이는 구간이 0을 포함해 확인하지 못함
 	* (2026.02) AI Tech Blog Team: 장기 기억(Memory)을 탑재한 자가 발전형 Multi-Agent 시스템 [v2.0 고도화](https://github.com/hwan6615/Multi-Agent-Tech-Blog-Automation)
 	* (2026.02) Salesforce xLAM 기반 Self-Correcting Agentic RAG 시스템 개발 [v1.0](https://github.com/hwan6615/RAG-Agent-Demo/tree/v1-basic)
 	  - (2026.02) v2.0 고도화: Hybrid Retrieval(BM25+Vector), Self-Correction, 실시간 검색 연동 [v2.0](https://github.com/hwan6615/RAG-Agent-Demo)
@@ -124,11 +128,11 @@ order: 4
 # Skills
 * Frameworks & Libraries:
 	* DL/NLP: Pytorch, Huggingface Transformers, Scikit-learn, Pandas, Numpy
-	* LLM/Agent: LangGraph, LangChain, LangSmith, OpenAI API, Tavily API, Dify
+	* LLM/Agent: LangGraph, LangChain, LangSmith, OpenAI API, Tavily API, Dify, Ollama
 	* Web/App: FastAPI, Streamlit, Bruno
 * Languages: Python
-* Databases & Retrieval: FAISS, Rank_BM25, MinIO
-* Research Areas: LLM/MLLM, RAG (Retrieval-Augmented Generation), Hybrid Retrieval, Agentic Workflow, Multi-Agent Systems, Long-term Memory, Function Calling, NLP, Prompt Engineering, LLM Ops
+* Databases & Retrieval: FAISS, Rank_BM25, MinIO, rdflib (RDF/SPARQL), pyshacl
+* Research Areas: LLM/MLLM, RAG (Retrieval-Augmented Generation), Hybrid Retrieval, Agentic Workflow, Multi-Agent Systems, Long-term Memory, Function Calling, NLP, Prompt Engineering, LLM Ops, Knowledge Graph, LLM Wiki
 * ML/CV Data & Eval Ops: VLM/OCR Pipeline, Typography T2I Data Curation, WebDataset, vLLM Serving, Object Storage, Benchmark Automation
 * Tools: Linux, Docker, Docker Compose, Kubernetes (k9s), Git, uv
 * Server: A6000, Titan, H100
