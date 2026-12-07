@@ -130,7 +130,7 @@ order: 4
 # Skills
 * Frameworks & Libraries:
 	* DL/NLP: Pytorch, Huggingface Transformers, Scikit-learn, Pandas, Numpy
-	* LLM/Agent: LangGraph, LangChain, LangSmith, OpenAI API, Tavily API, Dify, Ollama
+	* LLM/Agent: LangGraph, LangChain, LangSmith, OpenAI API, Tavily API, Dify, Ollama, MCP (Model Context Protocol)
 	* Web/App: FastAPI, Streamlit, Bruno
 * Languages: Python
 * Databases & Retrieval: FAISS, Rank_BM25, MinIO, rdflib (RDF/SPARQL), pyshacl
