@@ -82,6 +82,9 @@ order: 4
 		* Python 기반 multithreading/mini-batch 배치 스코어링 클라이언트 구현
 
 * Projects
+	* (2026.12) 취업 지원 현황을 자연어로 관리하는 MCP 서버 개발과 도구 선택 평가, 개인 프로젝트 [GitHub](https://github.com/hwan6615/job-tracker-mcp), [블로그](https://hwan6615.github.io/posts/job-tracker-mcp/)
+		* Python/SQLite로 도구 15개 구현 (단계별 통과율, 공고 URL 가져오기, OneNote 읽기 전용 연동, 토큰 인증 원격 모드), GitHub Actions CI (Linux/Windows, Python 3.10~3.13)
+		* 도구 설명이 모델을 제대로 움직이는지 재는 평가 하네스 구축: 41문항 중 38문항 통과 (claude-haiku-5-5, Claude Code 경유, 첫 호출만 채점)
 	* (2026.11 – 2026.12) LLM Wiki와 지식 그래프(RDF/SPARQL)를 함께 쓰는 논문 검색 시스템 개발과 위키만/일반 RAG와의 비교 평가, 개인 프로젝트 [GitHub](https://github.com/hwan6615/ontology-llm-wiki), [블로그](https://hwan6615.github.io/posts/llm-wiki-knowledge-graph/)
 		* video retrieval 논문 33편에서 모델이 추출한 사실을 코드가 원문 표와 대조해 RDF 그래프와 위키를 자동 구축, SPARQL 조회 결과에 근거(논문/표 번호)를 붙여 답변 (로컬 Ollama qwen3.5:9b)
 		* 조건을 가린 LLM 판정자(원문 인용을 코드가 검증)로 평가: 정밀도 0.98 (위키만 0.81, 일반 RAG 0.76), 위키만과의 재현율 차이는 구간이 0을 포함해 확인하지 못함
